@@ -1482,7 +1482,7 @@ hash = "ff1d74ae1cfd7ccd798ab9d238cc95a37d8bc7da3855d81e7743908cdf35c7ec"
 
 [[files]]
 file = "config/pneumaticcraft/thirdparty.cfg"
-hash = "a398caf6c3e563afdf0e981f805f546482125a620f9026408999b38c89b65c3a"
+hash = "db6c4b23c4f3313fb1ff4722eca83204783f4413fb7a2402bf0121c38ece3927"
 
 [[files]]
 file = "config/poweradapters.cfg"

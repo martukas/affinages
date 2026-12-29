@@ -60,3 +60,10 @@ Each player chooses, in the game:
 | `off-all` | hidden | hidden |
 
 Both start at `on`, which is Astral's normal look. The choice only affects what you see, and the game remembers it.
+
+## Yoyos updated, so that a thrown yoyo is visible
+
+`mods/yoyos.pw.toml`: Yoyos from 1.3.0.21 to 1.3.3.25
+
+With the other hand empty, a thrown yoyo was invisible. The author fixed this right after the version that SevTech ships. We take the latest version for
+Minecraft 1.12.2, and found no mechanical or balance conflicts with SevTech.

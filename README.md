@@ -34,7 +34,7 @@ or changed.
 
 ### Where the jars come from
 
-There are no jars in this repository.
+There are no mod jars in this repository.
 
 | Jars | Source |
 |---|---|

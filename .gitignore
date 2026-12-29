@@ -2,3 +2,8 @@
 *.zip
 *.exe
 /.idea/
+/fixes/build/
+/fixes/.gradle/
+/fixes/run/
+/fixes/logs/
+!/fixes/gradle/wrapper/gradle-wrapper.jar

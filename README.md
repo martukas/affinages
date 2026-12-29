@@ -29,6 +29,7 @@ or changed.
 | `pack.toml` | name, version, Minecraft and Forge versions |
 | `index.toml` | every file of the pack with its checksum; generated, never edited by hand |
 | `mods/*.pw.toml` | one small text file per mod: where to download the jar, and its checksum |
+| `fixes` | the source of our own mod with fixes to other mods; not part of what players download. See [fixes/README.md](fixes/README.md) |
 | `config`, `scripts`, `resources`, `oresources`, `structures`, `fontfiles`, `journeymap` | copied into the game folder as they are |
 
 ### Where the jars come from

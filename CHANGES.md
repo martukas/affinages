@@ -22,3 +22,15 @@ SevTech's file kept the old number.
 We follow the mod's default here, not whatever is most useful: by that measure we would be raising every other number too. It is not a
 strong balance setting either, since it is local and each player's own game decides it. The mantle is also an advanced recipe, so this
 gives nobody godlike powers early in the game.
+
+## Animalium's bears don't spawn
+
+`config/incontrol/spawn.json`: a rule at the top denies `animalium:bear`
+
+They spawn in the daytime, in open and closed areas, no matter how well lit, so a base can't be protected from them. Early in the game they are a
+genuine hazard. Later they are only a nuisance and a stressful scare, with no especially useful drops.
+
+Primal Core's black and brown bears are not affected.
+
+For now this holds for the whole game, including the early ages. We would rather let players switch the bears off themselves, through the game;
+see [IDEAS.md](IDEAS.md).

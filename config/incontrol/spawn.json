@@ -1,5 +1,9 @@
 [
     {
+        "mob": "animalium:bear",
+        "result": "deny"
+    },
+    {
         "mob": "minecraft:horse",
         "mincount": {
             "amount": 15

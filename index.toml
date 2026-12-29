@@ -1014,7 +1014,7 @@ hash = "e11621e2443d2a41859a36bd3a8cdab0ce19e32c63fc8b938412ebdd39a77cd3"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "972182c0515e73fe6b12dcacf6df19ca7749e0dee816decb98928a309031b9bf"
+hash = "35713d74522286b99ac0d6b416451436c85b1dc93c6dbaf2efd8e80513c6184f"
 
 [[files]]
 file = "config/incontrol/summonaid.json"

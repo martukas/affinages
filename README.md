@@ -16,7 +16,7 @@ default settings. Only the way it is delivered is ours:
 - `pack.toml` carries our own name and version.
 - This README, the licence and the git and packwiz settings are added.
 
-Every later commit is a deliberate change of ours. To see all of them: `git diff v0.1.0 main`.
+Every later change is deliberate. [CHANGES.md](CHANGES.md) lists them all, with the reasons. To see the files themselves: `git diff v0.1.0 main`.
 
 ## How it works
 
@@ -61,7 +61,8 @@ as removing a mod. Versions before 1.0.0 are trials.
 
 1. Edit the files, or add a mod with packwiz.
 2. Run `packwiz refresh`. It updates the checksums; without it, installing fails.
-3. Commit everything together, including `index.toml` and `pack.toml`.
+3. Describe the change and the reason for it in `CHANGES.md`.
+4. Commit everything together, including `index.toml` and `pack.toml`.
 
 Keep in mind:
 

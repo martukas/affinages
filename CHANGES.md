@@ -67,3 +67,11 @@ Both start at `on`, which is Astral's normal look. The choice only affects what 
 
 With the other hand empty, a thrown yoyo was invisible. The author fixed this right after the version that SevTech ships. We take the latest version for
 Minecraft 1.12.2, and found no mechanical or balance conflicts with SevTech.
+
+## The Transmutator burns buckets of liquid coralium
+
+Our own mod, Affinages Fixes ([fixes/](fixes/README.md))
+
+The recipe list shows a bucket of liquid coralium as fuel for AbyssalCraft's Transmutator, but it didn't burn. Now it does, and the empty bucket is given back.
+
+The author fixed this in AbyssalCraft 1.11.0. That version also changes progression, so we take only this fix and stay on the version that SevTech ships.

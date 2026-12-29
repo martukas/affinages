@@ -10,10 +10,17 @@ The other mods' jars stay as their authors published them. The fixes change thei
 | Fix | Changes | Runs on |
 |---|---|---|
 | Mantle specks | Astral Sorcery: `CapeArmorEffect.playConstellationCapeSparkles` (walking) and `CapeEffectVicio.playVicioElytraSparkles` (flying) | players only |
+| Transmutator fuel | AbyssalCraft: `TileEntityTransmutator.getItemBurnTime` | server and players |
 
 **Mantle specks:** each of the two methods gets one check at its start: if this player's specks are hidden, return. The change is made in
 `core/MantleSpecksTransformer`; the settings and the command are in `mantle/`. The settings are saved in `config/affinages_fixes.cfg`, which is not
 part of the pack, so updates never reset them. A server has no drawing code, so nothing is changed there.
+
+**Transmutator fuel:** AbyssalCraft recognises its fuel bucket by comparing the whole item with a stored copy, hidden data included. Other mods in the
+pack, Astral Sorcery among them, attach hidden data to items, so the two never match. `core/TransmutatorFuelTransformer` replaces that comparison:
+`transmutator/BucketFuel` asks whether it is the same kind of bucket with the same liquid. This is the check that AbyssalCraft's author introduced in
+1.11.0, except that there it accepts every fluid container. We accept only the bucket, because the machine can't empty other containers properly: a full
+Immersive Engineering jerrycan would burn for ten buckets and lose one.
 
 ## When a mod is updated
 

@@ -4,6 +4,8 @@ import net.minecraftforge.fml.relauncher.FMLLaunchHandler;
 import net.minecraftforge.fml.relauncher.IFMLLoadingPlugin;
 import net.minecraftforge.fml.relauncher.Side;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 
 /** Forge runs this before the other mods load, so that their classes can be changed as they come in. */
@@ -14,9 +16,11 @@ import java.util.Map;
 public class LoadingPlugin implements IFMLLoadingPlugin {
     @Override
     public String[] getASMTransformerClass() {
+        List<String> fixes = new ArrayList<>();
+        fixes.add("affinages.fixes.core.TransmutatorFuelTransformer");
         // The specks are only drawn in a player's game. On a server Forge has already removed that code from Astral.
-        if (FMLLaunchHandler.side() != Side.CLIENT) return new String[0];
-        return new String[] {"affinages.fixes.core.MantleSpecksTransformer"};
+        if (FMLLaunchHandler.side() == Side.CLIENT) fixes.add("affinages.fixes.core.MantleSpecksTransformer");
+        return fixes.toArray(new String[0]);
     }
 
     @Override public String getModContainerClass() { return null; }

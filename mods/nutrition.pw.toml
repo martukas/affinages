@@ -1,0 +1,8 @@
+name = "nutrition"
+filename = "Nutrition-1.12.2-4.3.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/WesCook/Nutrition/releases/download/v4.3.0/Nutrition-1.12.2-4.3.0.jar"
+hash-format = "sha256"
+hash = "1f5f69af7944de19e4c2662c3079115d45e60f4f464ed5c04d83e6fc58d8d00f"

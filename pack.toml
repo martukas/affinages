@@ -1,0 +1,13 @@
+name = "Affinages"
+author = "martukas"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2e024d8c3c2864a52e6ecf0e6a0289a64170fa454256b3c3204efa9c05221086"
+
+[versions]
+forge = "14.23.5.2860"
+minecraft = "1.12.2"

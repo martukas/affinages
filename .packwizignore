@@ -1,0 +1,7 @@
+.packwizignore
+/README.md
+/LICENSE
+*.jar
+*.zip
+*.exe
+/.idea/

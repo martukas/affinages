@@ -1,0 +1,8 @@
+name = "micdoodle-core"
+filename = "MicdoodleCore-1.12.2-4.0.2.280.jar"
+side = "both"
+
+[download]
+url = "https://github.com/martukas/affinages/releases/download/v0.1.0/MicdoodleCore-1.12.2-4.0.2.280.jar"
+hash-format = "sha256"
+hash = "a8dcb698eefe4f70ee1ff920227f261434e36a582a2752a057fd692161ad125d"

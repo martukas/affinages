@@ -1,0 +1,8 @@
+name = "sevtweaks-npc"
+filename = "SevTweaksNPC-0.0.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/DarkPacks/SevTech-Ages/releases/download/v3.0.8/SevTweaksNPC-0.0.4.jar"
+hash-format = "sha256"
+hash = "924b6f9cd11592bb0944dc4baaf64b826c4f21fd2ccf8628b6cb18659886339e"

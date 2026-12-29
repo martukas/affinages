@@ -1,0 +1,8 @@
+name = "galacticraft-core"
+filename = "GalacticraftCore-1.12.2-4.0.2.280.jar"
+side = "both"
+
+[download]
+url = "https://github.com/martukas/affinages/releases/download/v0.1.0/GalacticraftCore-1.12.2-4.0.2.280.jar"
+hash-format = "sha256"
+hash = "405f0bd7fb6ccb52512a6823d4b9eb288bbb9c1ac36ceba651738a85484f2fce"

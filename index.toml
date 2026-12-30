@@ -3120,6 +3120,11 @@ hash = "ce34e83de290593025766181e787a45e709429e21291ebc47951be95a32f465c"
 metafile = true
 
 [[files]]
+file = "mods/affinages-fixes.pw.toml"
+hash = "2dae049ef6be145a2379d8179c0ee66919c7f0d570c10aa2320306b383423a32"
+metafile = true
+
+[[files]]
 file = "mods/angry-pixel-the-betweenlands-mod.pw.toml"
 hash = "e0e2956ce2837ce55ebeedd070eb896d15c12eb193ee1d81444261421b1de557"
 metafile = true

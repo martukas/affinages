@@ -43,7 +43,7 @@ There are no mod jars in this repository.
 | 253 mods | CurseForge |
 | Nutrition, SevTweaks NPC | their authors' GitHub releases |
 | Galacticraft (3 jars) | uploaded to our [v0.1.0 release](https://github.com/martukas/affinages/releases/tag/v0.1.0) |
-| Adoorable, our own mod | uploaded to our release |
+| Adoorable and Affinages Fixes, our own mods | uploaded to our release |
 | Ferdinand's Flowers | by hand, once per machine: CurseForge blocks automatic downloads of it |
 
 SevTech ships Galacticraft, Nutrition and SevTweaks NPC inside its own zip, where the installer cannot reach them. That is why they

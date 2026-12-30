@@ -1,0 +1,8 @@
+name = "Affinages Fixes"
+filename = "affinages_fixes-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/martukas/affinages/releases/download/v0.2.0/affinages_fixes-0.1.0.jar"
+hash-format = "sha256"
+hash = "22fc5878f48efd87f2fbc330a5741c480efacb075c4d06edc8bbbe9e76a36b1c"

@@ -3,6 +3,8 @@
 A modified version of the [SevTech: Ages](https://www.curseforge.com/minecraft/modpacks/sevtech-ages) 3.2.3 modpack for Minecraft 1.12.2.
 Unofficial, not affiliated with its authors.
 
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
 SevTech: Ages is by Darkosto and the DarkPacks team: https://github.com/DarkPacks/SevTech-Ages
 
 **Status:** being set up, not ready to play.
@@ -41,6 +43,7 @@ There are no mod jars in this repository.
 | 253 mods | CurseForge |
 | Nutrition, SevTweaks NPC | their authors' GitHub releases |
 | Galacticraft (3 jars) | uploaded to our [v0.1.0 release](https://github.com/martukas/affinages/releases/tag/v0.1.0) |
+| Adoorable, our own mod | uploaded to our release |
 | Ferdinand's Flowers | by hand, once per machine: CurseForge blocks automatic downloads of it |
 
 SevTech ships Galacticraft, Nutrition and SevTweaks NPC inside its own zip, where the installer cannot reach them. That is why they

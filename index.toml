@@ -3110,6 +3110,11 @@ hash = "8df645f1128ee834c25cf67045411cba8c4a8631d77ec93b231beea06fc1744a"
 metafile = true
 
 [[files]]
+file = "mods/adoorable.pw.toml"
+hash = "3707bb4f118518adefbc05246b00796e4fe56244cae730e132f1922462e11ca9"
+metafile = true
+
+[[files]]
 file = "mods/advanced-generators.pw.toml"
 hash = "ce34e83de290593025766181e787a45e709429e21291ebc47951be95a32f465c"
 metafile = true

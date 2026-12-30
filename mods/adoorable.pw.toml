@@ -1,0 +1,8 @@
+name = "Adoorable"
+filename = "adoorable-0.15.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/martukas/affinages/releases/download/v0.2.0/adoorable-0.15.0.jar"
+hash-format = "sha256"
+hash = "d9624a068b416a172bf68aa21de3aaf8964e686e0976f03d868b65f46e812f3c"

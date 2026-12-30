@@ -82,3 +82,9 @@ Our own mod, Affinages Fixes ([fixes/](fixes/README.md))
 
 The table's window closed by itself when someone else opened or closed a chest that touches the storage network. No version of Simple Storage Network
 fixes this for packs with Fast Workbench, so we do.
+
+## Big doors
+
+`mods/adoorable.pw.toml`: our own mod, Adoorable
+
+Normal doors are too small for big openings.

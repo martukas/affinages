@@ -12,7 +12,7 @@ Every release is made with `release.py`, in the same way. The words tag, release
    stops halfway, solve the problem and run it again. A published version never changes: a mistake is corrected in the next one.
 4. **`live`** is a separate step, because this is when players get the version. Update the server first.
 
-**Our new jars** are those whose entry in `mods` links to this very version, for example `.../download/v0.2.0/adoorable-0.15.0.jar`. A jar that hasn't changed keeps the
+**Our new jars** are those whose entry in `mods` links to this very version, for example `.../download/v0.2.0/adoorable-0.15.1.jar`. A jar that hasn't changed keeps the
 link to the release where it first appeared.
 
 **The zip for new players** is packwiz's CurseForge export. The script adds the updater, and an `instance.cfg` with the command that makes Prism run the updater before every

@@ -75,3 +75,10 @@ Our own mod, Affinages Fixes ([fixes/](fixes/README.md))
 The recipe list shows a bucket of liquid coralium as fuel for AbyssalCraft's Transmutator, but it didn't burn. Now it does, and the empty bucket is given back.
 
 The author fixed this in AbyssalCraft 1.11.0. That version also changes progression, so we take only this fix and stay on the version that SevTech ships.
+
+## The Storage Request Table stays open
+
+Our own mod, Affinages Fixes ([fixes/](fixes/README.md))
+
+The table's window closed by itself when someone else opened or closed a chest that touches the storage network. No version of Simple Storage Network
+fixes this for packs with Fast Workbench, so we do.

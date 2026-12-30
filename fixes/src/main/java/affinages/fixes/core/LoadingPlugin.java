@@ -18,6 +18,7 @@ public class LoadingPlugin implements IFMLLoadingPlugin {
     public String[] getASMTransformerClass() {
         List<String> fixes = new ArrayList<>();
         fixes.add("affinages.fixes.core.TransmutatorFuelTransformer");
+        fixes.add("affinages.fixes.core.RequestTableTransformer");
         // The specks are only drawn in a player's game. On a server Forge has already removed that code from Astral.
         if (FMLLaunchHandler.side() == Side.CLIENT) fixes.add("affinages.fixes.core.MantleSpecksTransformer");
         return fixes.toArray(new String[0]);

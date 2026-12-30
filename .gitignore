@@ -7,3 +7,6 @@
 /fixes/run/
 /fixes/logs/
 !/fixes/gradle/wrapper/gradle-wrapper.jar
+/dev/tools/
+/dev/jars/
+/dev/build/

@@ -31,6 +31,7 @@ or changed.
 | `pack.toml` | name, version, Minecraft and Forge versions |
 | `index.toml` | every file of the pack with its checksum; generated, never edited by hand |
 | `mods/*.pw.toml` | one small text file per mod: where to download the jar, and its checksum |
+| `dev` | the script that makes a release, and how to use it; not part of what players download |
 | `fixes` | the source of our own mod with fixes to other mods; not part of what players download. See [fixes/README.md](fixes/README.md) |
 | `config`, `scripts`, `resources`, `oresources`, `structures`, `fontfiles`, `journeymap` | copied into the game folder as they are |
 
@@ -64,9 +65,11 @@ as removing a mod. Versions before 1.0.0 are trials.
 ## Making a change
 
 1. Edit the files, or add a mod with packwiz.
-2. Run `packwiz refresh`. It updates the checksums; without it, installing fails.
+2. Run `packwiz refresh` ([how to get packwiz](dev/README.md#what-you-need)). It updates the checksums; without it, installing fails.
 3. Describe the change and the reason for it in `CHANGES.md`.
 4. Commit everything together, including `index.toml` and `pack.toml`.
+
+Making a release: see [dev/README.md](dev/README.md).
 
 Keep in mind:
 

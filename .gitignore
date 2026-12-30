@@ -10,3 +10,7 @@
 /dev/tools/
 /dev/jars/
 /dev/build/
+/dev/audit/
+/dev/icon/
+/docs/superpowers/
+/.superpowers/

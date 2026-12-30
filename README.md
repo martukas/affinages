@@ -1,3 +1,6 @@
+<!-- icon.png was generated with Google Gemini -->
+<img src="icon.png" align="right" width="110" alt="">
+
 # Affinages
 
 A modified version of the [SevTech: Ages](https://www.curseforge.com/minecraft/modpacks/sevtech-ages) 3.2.3 modpack for Minecraft 1.12.2.
@@ -7,7 +10,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 SevTech: Ages is by Darkosto and the DarkPacks team: https://github.com/DarkPacks/SevTech-Ages
 
-**Status:** being set up, not ready to play.
+**Status:** trial version, tested in single player, not yet on a server.
 
 ## What is SevTech's and what is ours
 

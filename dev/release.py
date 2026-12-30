@@ -97,10 +97,11 @@ def check(v):
 
 
 def player_zip(exported, out):
-    """packwiz's CurseForge zip, plus the updater and the setting that makes Prism run it."""
+    """packwiz's CurseForge zip, plus our icon, the updater and the setting that makes Prism run it."""
     setting = COMMAND.replace('"', '\\"')
     with zipfile.ZipFile(exported) as a, zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as b:
         b.writestr('manifest.json', a.read('manifest.json'))   # first: this is how Prism tells what kind of pack it is
+        b.write('icon.png')   # Prism shows it for the instance
         b.writestr('instance.cfg', f'[General]\nConfigVersion=1.3\nInstanceType=OneSix\nOverrideCommands=true\nPreLaunchCommand="{setting}"\n')
         for i in a.infolist():
             if i.filename != 'manifest.json': b.writestr(i, a.read(i))
